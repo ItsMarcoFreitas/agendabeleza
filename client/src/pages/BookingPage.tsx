@@ -236,11 +236,6 @@ export default function BookingPage() {
     return !bookedTimes.includes(time);
   };
 
-  // Verificar se horário está disponível e não passou
-  const isTimeValid = (time: string, date: string) => {
-    return isTimeAvailable(time) && !isTimeInPast(time, date);
-  };
-
   // Verificar se horário já passou (apenas para hoje)
   const isTimeInPast = (time: string, date: string) => {
     const today = new Date().toISOString().split("T")[0];

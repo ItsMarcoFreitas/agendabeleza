@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
 import {
   collection,
   addDoc,
@@ -20,8 +19,6 @@ import {
   DollarSign,
   Clock,
   Plus,
-  Search,
-  Edit,
   Trash2,
   UserCheck,
   LogOut,

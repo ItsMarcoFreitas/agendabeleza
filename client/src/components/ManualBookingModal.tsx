@@ -46,7 +46,7 @@ export default function ManualBookingModal({
     }
   }, [formData.serviceId, formData.date, services]);
 
-  const generateAvailableTimes = (duration: number) => {
+  const generateAvailableTimes = (_duration: number) => {
     const times: string[] = [];
 
     // Usar horário do profissional ou padrão
